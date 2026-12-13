@@ -1,160 +1,116 @@
-# NotificationPlayer
+# NotificationPlayer · Android 8+
 
-Android-приложение для озвучивания уведомлений через Piper TTS.
+Слушайте уведомления, диктуйте сообщения и превращайте текст с экрана в аудиозапись. Например, можно начать слушать длинный пост, открыть его в истории и отправить другу, пока телефон продолжает читать.
 
-Скачайте APK в разделе [Releases](../../releases).
+[**↓ Скачать APK 2.1**](https://github.com/dictovod/NotificationPlayer/releases/download/v2.1/NotificationPlayer_v2.1.apk)　·　[**Открыть демо**](https://dictovod.github.io/NotificationPlayer/)　·　[**▶ Видео на YouTube · 1:25**](https://youtu.be/2gUjvkKkXgc)
 
-## 🎮 Живое демо
+[![Видео о NotificationPlayer 2.1 — как превратить текст с экрана в аудио](media/cover.jpg)](https://youtu.be/2gUjvkKkXgc)
 
-[![Открыть демо](https://img.shields.io/badge/▶%20Открыть%20демо-5b8eff?style=for-the-badge&logo=android&logoColor=white)](https://dictovod.github.io/NotificationPlayer/)
+[Установка](#установка) · [Чтение с экрана](#чтение-с-экрана) · [Уведомления](#уведомления) · [iPhone](#iphone) · [English](#english)
 
-# 🔔 NotificationPlayer
+## Установка
 
-> **Превратите любое уведомление в голосовое сообщение**  
-> *Turn any notification into a voice announcement*
+1. Откройте [релиз 2.1](https://github.com/dictovod/NotificationPlayer/releases/tag/v2.1) и скачайте APK. Нужен **Android 8.0 (API 26) или новее**. Сам файл занимает около 542 МБ. Оставьте дополнительное место для установки и голосовых моделей.
+2. Если Android запросит разрешение на установку, выдайте его браузеру или файловому менеджеру, которым открыли APK. После установки разрешение можно отозвать.
+3. При первом запуске дождитесь подготовки голосовых моделей. Выберите нужные функции и включите соответствующие разрешения.
 
----
+| Что хотите сделать | Что включить |
+| --- | --- |
+| Слышать новые уведомления | Доступ к уведомлениям в настройках Android |
+| Выбирать текст касанием | Службу «NotificationPlayer Голос» в специальных возможностях и отображение поверх других приложений для плавающей кнопки |
+| Диктовать сообщения | Доступ к микрофону |
+| Применять серверные правила | Интернет и API-ключ в настройках приложения |
 
-## 🇷🇺 Русский
+> Доступ к уведомлениям и специальным возможностям позволяет приложению получать содержимое сообщений и экрана. Учитывайте это при работе с личной перепиской. В релизе 2.1 опубликована debug-сборка.
 
-### Что это?
+## Чтение с экрана
 
-**NotificationPlayer** — Android-приложение, которое перехватывает уведомления на вашем телефоне, обрабатывает их через облачный сервер и озвучивает результат живым голосом (TTS Piper — Irina / Ruslan).
+[**Посмотреть 7 экранов приложения и послушать голоса**](https://dictovod.github.io/NotificationPlayer/) · [Видео с момента выбора голоса](https://youtu.be/2gUjvkKkXgc?t=19)
 
-Никаких касаний экрана. Телефон говорит сам.
+| 1. Читать | 2. Голос | 3. Поделиться |
+| :---: | :---: | :---: |
+| [![Выбор голоса и скорости](media/3.webp)](media/3.webp) | [![История с отметками «С экрана»](media/8.webp)](media/8.webp) | [![Копирование текста и отправка аудио](media/9.webp)](media/9.webp) |
 
-### Для кого это?
+1. Во вкладке **«Читать»** включите кнопку чтения. Выберите Руслана, Ирину, свой голос или системный голос Android. По умолчанию выбран **Руслан**. Скорость регулируется от **0,5× до 2×**.
+2. Откройте пост или сообщение. Нажмите на **плавающий микрофон → «Читать» → нужный текст**. Текст должен быть доступен службе специальных возможностей Android.
+3. Нажмите **«К записи»** на плашке. Откроется соответствующая запись во вкладке **«Голос»**, а чтение продолжится в фоне. Записи с экрана отмечены бирюзовой кнопкой и подписью «С экрана».
+4. Удерживайте запись, чтобы скопировать текст или отправить его. Когда аудио готово, им можно поделиться в **WAV** или **OGG**.
 
-| Сфера | Сценарий |
-|-------|----------|
-| 💳 **Финансы** | Банковские переводы, пополнения, СБП, ЮMoney — сумма и отправитель вслух |
-| 🛒 **Торговля и бизнес** | Новый заказ, оплата от клиента, статус отгрузки — руки заняты, вы всё слышите |
-| 🚗 **Курьеры и водители** | Новый заказ, адрес, изменение маршрута — глаза на дороге |
-| 🏭 **Производство и склад** | Сигналы оборудования, поступление товара, тревоги |
-| 🏠 **Умный дом** | Датчики движения, температура, сигнализация — любое событие в голос |
-| 💊 **Здоровье** | Напоминания о лекарствах, показания приборов, сигналы мониторов |
-| 📦 **Маркетплейсы** | Wildberries, Ozon, Авито — новый заказ или сообщение от покупателя |
-| 💬 **Мессенджеры** | Сообщения от конкретных людей или ключевые слова — только нужное |
+**Если кнопки «К записи» нет**, проверьте во вкладке «Читать» сначала «Сохранять во вкладке „Голос“», затем «Показывать кнопку „К записи“». Запись сохраняется в обычном темпе. Для автоскрытия плашки выберите задержку **0 секунд**, чтобы она исчезала сразу после чтения.
 
-### Как это работает?
+**Голоса выбираются отдельно.** Например, уведомления можно слушать своим голосом, посты — голосом Руслана, а продиктованные фразы — голосом Ирины. Голос для диктовки и озвучивание распознанного текста настраиваются во вкладке «Клавиатура».
 
-```
-Уведомление на телефоне
-        ↓
-Приложение перехватывает текст
-        ↓
-Отправляет на облачный сервер
-        ↓
-Сервер фильтрует через ваш regex
-        ↓
-Возвращает обработанный текст
-        ↓
-Телефон озвучивает голосом
-```
+## Уведомления
 
-### Ключевые возможности
+В **«Настройках»** выберите MP3-мелодию или голос. Отрегулируйте громкость и скорость речи, нажмите **«Тест звука»**. Задайте тихие часы, чтобы телефон молчал ночью.
 
-- 🎙 **Живой голос** — TTS Piper, женский (Irina) и мужской (Ruslan), работает офлайн
-- 🔍 **Гибкая фильтрация** — regex-паттерны: озвучивайте только нужное, в нужном формате
-- 📱 **Любые приложения** — Сбербанк, Telegram, WhatsApp, любой маркетплейс — всё что показывает уведомления
-- ⚙️ **Несколько устройств** — каждому телефону свой ключ и свои правила обработки
-- 🌙 **Тихие часы** — не беспокоит ночью
-- 🔋 **Работает в фоне** — оптимизирован для MIUI / HyperOS
-- 📂 **Сохранение настроек** — ключ и настройки переживают переустановку приложения
+| Режим | Как обрабатывается текст |
+| --- | --- |
+| Без сервера | Отключите «Использовать сервер». Встроенные голоса Piper работают на телефоне без интернета. |
+| С сервером | Укажите API-ключ и сохраните настройки. Приложение отправляет текст уведомления на сервер. Сервер применяет ваши правила фильтрации (regex) и возвращает текст для озвучивания на телефоне. |
 
-### Требования
+Для нескольких устройств можно задать отдельные ключи и правила. Например, на рабочем телефоне озвучивать только сумму оплаты, а на складском — номер нового заказа.
 
-- Android 8.0 (API 26) и выше
-- ~450 МБ свободного места (голосовые модели)
-- Доступ к интернету
+<details>
+<summary><b>Где пригодится озвучивание — 8 примеров</b></summary>
 
-### Установка
+| Сфера | Что услышите |
+| --- | --- |
+| Банки и платежи | Сумму перевода и отправителя из уведомления банка, СБП или ЮMoney |
+| Торговля | Оплату от клиента или изменение статуса отгрузки |
+| Курьеры и доставка | Адрес заказа или изменение маршрута |
+| Производство и склад | Сигнал оборудования или поступление товара |
+| Умный дом | Срабатывание датчика движения или изменение температуры |
+| Здоровье | Напоминание о приёме лекарства |
+| Маркетплейсы | Новый заказ на Ozon, Wildberries или сообщение на Авито |
+| Мессенджеры | Сообщения от выбранных отправителей или с ключевыми словами |
 
-1. Скачайте последний APK со страницы [Releases](../../releases)
-2. Разрешите установку из неизвестных источников
-3. При первом запуске выдайте все запрошенные разрешения
-4. Введите API-ключ в настройках и нажмите **Сохранить**
+Состав сообщения зависит от текста, который исходное приложение показывает в уведомлении.
 
-> ⚠️ При первом запуске приложение скопирует голосовые модели (~130 МБ) — это займёт 15–30 секунд.
+</details>
 
----
+<details>
+<summary><b>Если кнопка пропала или уведомления перестали звучать</b></summary>
 
-## 🇬🇧 English
+- Проверьте доступ к уведомлениям, громкость и тихие часы. На MIUI и HyperOS проверьте разрешение на автозапуск и ограничения фоновой работы.
+- Для плавающего микрофона проверьте разрешение поверх других окон и перезапустите службу «NotificationPlayer Голос» в специальных возможностях.
+- Перед переустановкой сохраните API-ключ отдельно. Если настройки восстановились из папки Downloads, проверьте их и заново выдайте системные разрешения.
 
-### What is it?
+</details>
 
-**NotificationPlayer** is an Android app that intercepts notifications on your phone, processes them through a cloud server, and reads the result aloud using a natural-sounding voice (Piper TTS — Irina / Ruslan).
+## iPhone
 
-No screen taps needed. Your phone speaks for itself.
+**Версии для iOS пока нет.** APK устанавливается только на Android. В браузере iPhone можно [посмотреть интерфейс и послушать голоса](https://dictovod.github.io/NotificationPlayer/).
 
-### Who is it for?
+Обычное приложение iOS не получает общий доступ к уведомлениям других приложений. Apple предлагает [Accessory Notifications](https://developer.apple.com/documentation/accessorynotifications) для пересылки уведомлений на подключённый аксессуар, например часы. Пользователь выбирает приложения, от которых разрешает пересылку. Для обычных пользователей Apple ограничивает эту возможность территорией ЕС и учётными записями Apple с регионом ЕС. Такой механизм не даёт NotificationPlayer общего доступа к сообщениям для серверной фильтрации.
 
-| Use case | Scenario |
-|----------|----------|
-| 💳 **Finance** | Bank transfers, top-ups, instant payments — amount and sender read aloud |
-| 🛒 **Business & retail** | New order, payment received, shipment status — hands busy, you hear everything |
-| 🚗 **Couriers & drivers** | New job, address, route change — eyes on the road |
-| 🏭 **Manufacturing & warehouse** | Equipment alerts, stock arrivals, alarms |
-| 🏠 **Smart home** | Motion sensors, temperature, security alerts — any event voiced aloud |
-| 💊 **Healthcare** | Medication reminders, device readings, monitor alerts |
-| 📦 **Marketplaces** | New order or buyer message — instant audio alert |
-| 💬 **Messengers** | Messages from specific contacts or matching keywords — only what matters |
+<details>
+<summary>Что потребовалось бы для разработки под iOS</summary>
 
-### How it works?
+Для отдельного клиента понадобились бы Mac, Xcode и реализация функций средствами iOS, например на Swift. При бесплатном тестировании на личном устройстве профиль действует 7 дней. Для распространения через TestFlight нужна [Apple Developer Program](https://developer.apple.com/programs/) — обычно 99 долларов США в год. [Сравнение вариантов у Apple](https://developer.apple.com/support/compare-memberships/).
 
-```
-Notification appears on phone
-        ↓
-App intercepts the text
-        ↓
-Sends it to the cloud server
-        ↓
-Server filters via your regex pattern
-        ↓
-Returns processed text
-        ↓
-Phone reads it aloud
-```
+</details>
 
-### Key features
+## English
 
-- 🎙 **Natural voice** — Piper TTS, female (Irina) and male (Ruslan), works offline
-- 🔍 **Flexible filtering** — regex patterns: hear only what matters, in the format you want
-- 📱 **Any app** — banking apps, Telegram, WhatsApp, any marketplace — anything that sends notifications
-- ⚙️ **Multiple devices** — each phone gets its own API key and processing rules
-- 🌙 **Quiet hours** — silence during night hours
-- 🔋 **Background stable** — optimized for MIUI / HyperOS battery management
-- 📂 **Settings survive reinstall** — API key and config stored in Downloads folder
+**NotificationPlayer** reads Android notifications and on-screen text aloud. You can also dictate a message and hear it played back. Choose voices separately for notifications, dictation and screen reading.
 
-### Requirements
+[Download for Android 8+](https://github.com/dictovod/NotificationPlayer/releases/latest) · [Explore the actual screens](https://dictovod.github.io/NotificationPlayer/) · [Watch the video in Russian](https://youtu.be/2gUjvkKkXgc)
 
-- Android 8.0 (API 26) or higher
-- ~450 MB free storage (voice models)
-- Internet connection
+<details>
+<summary><b>Setup, use cases and privacy</b></summary>
 
-### Installation
+1. Download the APK (about 542 MB for v2.1, debug build). Allow installation from the app opening the file and leave extra storage for voice models.
+2. Grant notification access for alerts. Choose a melody or speech, set the volume and speed, and configure quiet hours. On MIUI or HyperOS check background restrictions if alerts stop.
+3. For screen reading, enable the accessibility service and floating overlay. Tap the microphone, select **Читать** (Read), then tap accessible text. Choose Ruslan, Irina, your own voice or Android speech at 0.5–2× speed.
+4. Enable history to open the saved item under **Голос** (Voice) during playback. Long-press it to copy text or share WAV or OGG audio. Dictation requires microphone access.
 
-1. Download the latest APK from the [Releases](../../releases) page
-2. Allow installation from unknown sources
-3. On first launch, grant all requested permissions
-4. Enter your API key in Settings and tap **Save**
+Built-in Piper voices work offline. Optional server processing sends notification text to your server for regex filtering, then reads the returned text on the phone. Each device can have its own API key and rules. Keep a backup of your key before reinstalling.
 
-> ⚠️ On first launch the app will copy voice models (~130 MB) — this takes 15–30 seconds.
+Use alerts for payments, orders, deliveries, equipment, smart home events, medication reminders, marketplaces and messages. The available details depend on the source notification. There is no iOS build.
+
+</details>
 
 ---
 
-## 👨‍💻 Author
-
-Developed by **Денис Сочи**  
-Telegram: [@lp85d](https://t.me/lp85d)
-
----
-
-<div align="center">
-  <sub>Made with ❤️ for people whose hands are always busy</sub>
-</div>
-
-Читать уведомления других приложений сторонним iOS-приложениям нельзя. В iOS 26.3 появилась функция «Notification Forwarding», которая позволяет пересылать уведомления с iPhone на стороннее устройство и выбирать приложения, откуда они берутся. Но она подходит не нам:
-Она сделана для аксессуаров вроде смарт-часов и работает только с одним подключённым устройством.
-По правилам Apple, получатель не может передавать эти данные другим приложениям или устройствам. Отправка на сервер под это не подходит.
-Что понадобится: Mac с Xcode и новый код на Swift. Для TestFlight нужен аккаунт разработчика за $99 в год. Для личной установки хватит бесплатного профиля, но подпись обновляется каждые 7 дней.
+**Денис Сочи** · [Telegram @lp85d](https://t.me/lp85d) · [Все релизы](https://github.com/dictovod/NotificationPlayer/releases) · [Презентация PDF](NotificationPlayer_Presentation.pdf)
